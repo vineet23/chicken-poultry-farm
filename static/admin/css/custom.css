@@ -1,0 +1,47 @@
+/* Header bar */
+#header {
+    background: #004643; /* deep teal */
+    color: #ffffff;
+}
+
+#header a:link,
+#header a:visited {
+    color: #ffffff;
+}
+
+/* Logo / site name */
+#site-name a {
+    color: #f9bc60;
+    font-weight: 700;
+}
+
+/* Left sidebar */
+#content-related,
+.module caption,
+.module h2 {
+    background: #001e1d;
+    color: #ffffff;
+}
+
+/* Breadcrumbs */
+div.breadcrumbs {
+    color: #abd1c6;
+}
+
+/* Primary action buttons */
+.submit-row input.default,
+.button,
+input[type=submit].default {
+    background: #f9bc60;
+    border-color: #f9bc60;
+    color: #001e1d;
+}
+
+.submit-row input.default:hover,
+.button:hover,
+input[type=submit].default:hover {
+    background: #e9a94f;
+    border-color: #e9a94f;
+}
+
+
